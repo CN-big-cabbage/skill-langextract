@@ -1,11 +1,14 @@
 ---
 name: langextract
 description: Google 出品的 Python 库，用 LLM 从非结构化文本中提取结构化信息，每个提取结果精确对应源文本位置，支持交互式可视化，适配 Gemini/OpenAI/Ollama 等多种模型
-version: 0.1.0
+version: 0.1.1
 metadata:
-  openclaw_requires: ">=1.0.0"
-  emoji: 🔍
-  homepage: https://github.com/google/langextract
+  openclaw:
+    requires:
+      bins:
+        - python3
+    emoji: 🔍
+    homepage: https://github.com/google/langextract
 ---
 
 # LangExtract — LLM 驱动的结构化信息提取
